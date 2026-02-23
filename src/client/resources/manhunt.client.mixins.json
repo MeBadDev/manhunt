@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "net.mebaddev.manhunt.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ExampleClientMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
